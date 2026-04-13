@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../AM.apllicationCore/AM.apllicationCore.csproj" />
+  <Project Path="Am.ui.console.csproj" />
+</Solution>
